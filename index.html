@@ -673,12 +673,6 @@
         }, 500);
     });
     
-    // Clear button
-    clearBtn.addEventListener('click', () => {
-        if (confirm('Clear availability status?')) {
-            availabilityWidget.textContent = '';
-            localStorage.removeItem(STORAGE_KEY);
-        }
     });
     
     // Smooth scroll for anchor links
